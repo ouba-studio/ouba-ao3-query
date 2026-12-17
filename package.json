@@ -1,0 +1,42 @@
+{
+  "name": "@ouba-studio/ouba-ao3-query",
+  "version": "1.0.0",
+  "description": "Zero-dep MIT JavaScript compiler, validator & preset library for Archive of Our Own (AO3) hidden 'Search Within Results' syntax (otp:true, word counts, boolean tags).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ouba Studio <team@ouba.art>",
+  "homepage": "https://www.ouba.art/tools/ao3-search-filter-builder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouba-studio/ouba-ao3-query.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ouba-studio/ouba-ao3-query/issues"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./compiler": "./src/compiler.mjs",
+    "./parser": "./src/parser.mjs",
+    "./presets": "./src/presets.mjs"
+  },
+  "bin": {
+    "ouba-ao3-query": "./bin/ouba-ao3-query.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ao3",
+    "archive-of-our-own",
+    "fanfiction",
+    "search-query",
+    "query-builder",
+    "interactive-fiction",
+    "javascript",
+    "cli"
+  ]
+}
