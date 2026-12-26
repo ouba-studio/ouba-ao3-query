@@ -103,3 +103,11 @@ console.log(preset.query);
 - **Reading & Short-Drama App Cost Calculator:** https://www.ouba.art/tools/reading-app-coin-cost-calculator
 - **Play interactive romance & build custom tropes in `/create`:** https://www.ouba.art/
 - **Contact:** team@ouba.art
+
+## Companion Tool: AO3 Full-Cast Audiobook Maker ($0 Local WebGPU)
+
+Found a 200k-word fic using this query builder? Turn any AO3 EPUB or work page into a **100%-local multi-voice full-cast audiobook** (Kokoro-82M WebGPU + downloadable `.wav`, zero server upload):
+
+- **AO3 Audiobook Maker Guide & Live Studio:** https://www.ouba.art/ao3-audiobook-maker · https://www.ouba.art/tools/story-to-audiobook
+- **One-Click AO3 Userscript & Browser Extensions (MIT):** https://github.com/ouba-studio/ouba-extensions
+- **Free T4 GPU Google Colab Batch Audiobook Notebook:** https://colab.research.google.com/github/ouba-studio/ouba-extensions/blob/main/notebooks/ao3_epub_to_fullcast_audiobook.ipynb
